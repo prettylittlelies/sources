@@ -73,8 +73,8 @@
     "eslint-config-next": "15.2.2",
     "postcss": "^8.5.3",
     "tailwindcss": "^3.4.17",
-    "tailwindcss-patch": "^7.1.0",
+    "tailwindcss-patch": "^8.7.3",
     "typescript": "^5",
-    "unplugin-tailwindcss-mangle": "^4.1.0"
+    "unplugin-tailwindcss-mangle": "^5.1.1"
   }
 }
